@@ -17,3 +17,6 @@
 ## 🔧 Скачать .exe
 
 [Скачать последнюю версию](https://github.com/blocknotTXT/Song-Downloader-For-GeometryDash/releases)
+
+
+пишити при обнаружение багов!
